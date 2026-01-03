@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvDealerTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Dealers Total:"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvGameFeed"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#1C1B1B"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvDealerTotal" />
+
+    <EditText
+        android:id="@+id/etPlayersBet"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="player name"
+        android:inputType="textPersonName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvGameFeed" />
+
+    <TextView
+        android:id="@+id/tvPlayerMoney"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Players Money:"
+        android:textColor="#0E0E0E"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etPlayersBet" />
+
+    <TextView
+        android:id="@+id/tvPlayerTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Players Total:"
+        android:textColor="#1C1C1C"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPlayerMoney" />
+
+    <Button
+        android:id="@+id/btnDeal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:onClick="onDealCards"
+        android:text="Deal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPlayerTotal" />
+
+    <Button
+        android:id="@+id/btnHitMe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:onClick="onHit"
+        android:text="Hit Me"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnDeal" />
+
+    <Button
+        android:id="@+id/btnStand"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:onClick="onStand"
+        android:text="Stand"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnHitMe" />
+</androidx.constraintlayout.widget.ConstraintLayout>
